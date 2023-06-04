@@ -49,3 +49,23 @@ Opdrachtgever, IT alleen kruisen de rest niet bij de communicatiematrix
 email:
 vertel over je datalek, samenvatting management aangeven.
 de datalek moet je avg moeten naar de klanten communiceren
+
+Opzoeken wat de problemen zijn
+
+Datalek, management:
+virus scanner staan uit
+firewall staan uit
+Data lek plaatsvinden melden
+Database wachtwoord was zwak wachtwoord
+
+email:
+Adviseren over datalek melden
+Vervolgacties melden over datalek
+
+Logboek is oplossen
+avg moet je aangeven op het examen!
+Tools helemaal weergeven
+Logboek moet je de oplossen vermelden
+Communicatie is belangrijk!
+Externe partijen alleen melden zijn:
+IT beheerde, dus alleen IT!
